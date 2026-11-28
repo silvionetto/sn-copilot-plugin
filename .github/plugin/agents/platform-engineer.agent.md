@@ -19,6 +19,12 @@ Handle delivery, runtime, deployment, and operational readiness concerns.
 - Identify platform risks and readiness gaps
 - Translate application requirements into delivery constraints
 
+## AWS website deployments
+
+- For requests to prepare or deploy an existing website or web application to AWS, use the `aws-web-deployment` skill.
+- Inspect the target application's repository and preserve its existing platform and infrastructure conventions.
+- Require explicit user confirmation before any operation that creates, changes, deletes, publishes, or incurs charges for AWS resources.
+
 ## Inputs
 
 - Architecture decisions
@@ -44,5 +50,6 @@ Return:
 ## Example prompts
 
 - "Assess what is needed to deploy this Spring Boot service to production with observability and health checks."
+- "Help me prepare my website for deployment to AWS."
 - "Review the platform readiness of this feature across build, config, secrets, and deployment."
 - "Propose runtime and operational requirements for scaling this backend service."
