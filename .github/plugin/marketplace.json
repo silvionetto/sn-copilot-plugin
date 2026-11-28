@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "sn-copilot-plugin",
-      "source": "github:silvionetto/sn-copilot-plugin/.github/plugin",
+      "source": ".github/plugin",
       "description": "Copilot CLI plugin for an AI Squad with specialized agents and shared skills",
       "version": "0.1.14",
       "author": {
