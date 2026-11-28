@@ -86,7 +86,7 @@ Each specialist should hand off a compact result with objective, assumptions, fi
 
 - **Name:** `sn-copilot-plugin`
 - **Description:** Copilot CLI plugin for an AI Squad with specialized agents and shared skills
-- **Version:** `0.1.14`
+- **Version:** `0.1.13`
 - **License:** `UNLICENSED`
 - **Copilot engine:** `>=1.0.0`
 
@@ -102,7 +102,6 @@ This repo exposes these agents to Copilot CLI through the documented repository-
 - `/agent tester`
 - `/agent platform-engineer`
 - `/agent support`
-- `/agent video-maker`
 
 Use `/agent` in this repository, then select one of the above roles.
 
@@ -150,7 +149,7 @@ The marketplace manifest uses Copilot CLI's required marketplace schema: a top-l
 
 Marketplace installs now point at `.github/plugin`, which gives Copilot a flattened package root containing `plugin.json`, `skills/`, and runtime agent copies under `com.github.copilot/agents/`.
 
-On Copilot CLI 1.0.82, the runtime logs warn that plugins declaring the Agent Plugins v1 `$schema` read agents only from `com.github.copilot/agents`, not from the plugin-root `agents/` directory.
+On Copilot CLI 1.0.82, the runtime logs warn that plugins declaring the Agent Plugins v1 `$schema` read agents only from `com.github.copilot/agents`, not from the plugin-root `agents/` directory. This repository therefore keeps `agents/*.agent.md` as the authoring source and materializes the runtime copies in both install layouts.
 
 Installed plugin agents resolve as `sn-copilot-plugin:<agent-name>`, such as `sn-copilot-plugin:project-manager`.
 
